@@ -1,0 +1,66 @@
+# Node modules
+node_modules/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Runtime data
+pids/
+*.pid
+*.seed
+
+# Coverage directory used by tools like istanbul
+coverage/
+coverage/lcov-report/
+.nyc_output/
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Build output
+dist/
+build/
+lib/
+out/
+
+# Next.js, Vercel, and other frameworks
+.next/
+.vercel/
+
+# Parcel, cache and other caches
+.parcel-cache/
+.cache/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Env files
+.env
+.env.*.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Uploaded files (keep out of repo)
+uploads/
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+
+# Misc
+.eslintcache
+.prettiercache
+.turbo/
+node-repl-history
